@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thief Detector – Monitor Keamanan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="smiley.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="kiri">
+    <span class="pill hitam">Internet of Things (IoT) Project</span>
+    <h1>Thief<br>Detector</h1>
+  </div>
+  <div class="kanan">
+    <p class="pill kuning">Smart Motion &amp; Sound-Based Security System</p>
+    <div class="identitas">
+      <p><strong>Khaira Nabila</strong> · NIM 2507645</p>
+      <p>Kelompok 5 · Algoritma &amp; Pemrograman</p>
+    </div>
+    <span id="koneksi" class="pill putih">Menghubungkan…</span>
+  </div>
+</header>
+
+<main>
+  <section id="status" class="status aman" aria-live="polite">
+    <p class="label">Status ruangan</p>
+    <p id="statusTeks" class="besar">—</p>
+    <p id="statusWaktu" class="kecil">Menunggu data pertama</p>
+  </section>
+
+  <section class="grid">
+    <div class="kartu kuning"><p class="label">Gerakan (PIR)</p><p id="vGerak" class="nilai">—</p></div>
+    <div class="kartu"><p class="label">Amplitudo suara</p><p id="vAmp" class="nilai">—</p><p class="kecil">Batas alarm: 300</p></div>
+    <div class="kartu"><p class="label">Buzzer</p><p id="vBuzzer" class="nilai">—</p></div>
+    <div class="kartu kuning"><p class="label">Alarm tercatat</p><p id="vJumlah" class="nilai">—</p><p class="kecil">dari 30 data terakhir</p></div>
+  </section>
+
+  <section class="kartu">
+    <h2>Amplitudo suara</h2>
+    <canvas id="grafik" width="900" height="240" aria-label="Grafik amplitudo suara"></canvas>
+  </section>
+
+  <section class="kartu">
+    <h2>Riwayat terbaru</h2>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>Waktu</th><th>PIR</th><th>Amplitudo</th><th>Gerakan</th><th>Suara</th><th>Status</th></tr></thead>
+        <tbody id="tabel"><tr><td colspan="6">Memuat data…</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+  <img class="stiker-bawah" src="smiley.png" alt="Stiker senyum">
+  <p class="catatan">“Detect the Movement, Recognize the Threat, Protect Your Space.”</p>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
